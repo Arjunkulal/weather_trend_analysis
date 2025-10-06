@@ -1,0 +1,21 @@
+# Core Python packages
+requests==2.31.0
+pandas==2.0.3
+numpy==1.26.4
+
+# PySpark for big data processing
+pyspark==3.4.1
+
+# Database connectivity
+# sqlite3 is built-in with Python, no installation needed
+
+# Visualization packages
+matplotlib==3.7.2
+seaborn==0.12.2
+
+# Configuration and utilities
+python-dotenv==1.0.0
+
+# Development and testing (optional)
+pytest==7.4.0
+jupyter==1.0.0
